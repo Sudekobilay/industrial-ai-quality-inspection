@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment and secrets
+.env
+.env.*
+
+# Data and artifacts (never commit)
+data/
+datasets/
+runs/
+bundles/
+blobs/
+artifacts/
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+
+# Tools and operating systems
+.cache/
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# Frontend (future milestone)
+node_modules/
